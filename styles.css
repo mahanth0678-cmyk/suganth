@@ -43,7 +43,8 @@ body {
 @media (orientation: portrait) {
   .game-shell {
     width: 100vw;
-    height: 100vh;
-    aspect-ratio: auto;
+    height: auto;
+    max-height: 100vh;
+    aspect-ratio: 16 / 9;
   }
 }
